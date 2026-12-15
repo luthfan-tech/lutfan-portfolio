@@ -27,7 +27,7 @@ This repository contains my personal 3D spatial developer portfolio. Built for t
 
 - 🚀 **Hackathon Submission**: [lutfan.isonewho.codes/a/unstop](https://lutfan.isonewho.codes/a/unstop)
 - ⚡ **Direct Mirror**: [lutfan-portfolio.vercel.app](https://lutfan-portfolio.vercel.app)
-- 🎓 **Education**: B.E. in Computer Science (2022 &ndash; 2026)
+- 🎓 **Education**: B.Tech in Computer Science & Engineering (First-year student)
 - ☕ **Support**: [buymeacoffee.com/luthfanmakl](https://buymeacoffee.com/luthfanmakl)
 - 📬 **Inquiries**: [contact@lutfan.dev](mailto:contact@lutfan.dev)
 
@@ -77,8 +77,8 @@ This repository contains my personal 3D spatial developer portfolio. Built for t
 
 1. **Procedural 3D Voxel Typography Centerpiece**
    - Renders `LUTFAN MOHAMMED ASIF` using procedural voxel geometry.
-   - Zero `.glb` download latency with instantaneous first paint (< 100ms TTI).
-   - Smooth 60/120 FPS cursor parallax and spring-damped interactive tilt.
+   - Zero `.glb` downloads via procedural Three.js voxel geometry.
+   - Smooth cursor parallax and spring-damped interactive tilt.
 
 2. **Smart 3D Aerodynamic Cursor**
    - Modeled after a custom pillowy aerodynamic delta pointer with 3D specular ridge bevels.
@@ -120,8 +120,8 @@ This repository contains my personal 3D spatial developer portfolio. Built for t
 | **AdaptLearn** | Adaptive EdTech & Accessibility | Bayesian Knowledge Tracing, Epsilon-greedy multi-format selection, Web Speech API audio synthesis | [Live Demo](https://adaptlearn-1mcc.onrender.com) • [Repo](https://github.com/luthfan-tech/Adaptlearn.git) |
 | **30-Day Full-Stack Sprint** | Web Architecture & Security | React component lifecycle, state lifting, REST API contracts, JWT auth, and OWASP defense practices | [Repo](https://github.com/luthfan-tech/30-day-fullstack-challenge.git) |
 | **Python Libraries Sprint** | Data Science & Numerical ML | NumPy vector operations, Pandas dataframe aggregations, Matplotlib charts, and PyTorch Autograd training loops | [Repo](https://github.com/luthfan-tech/python-libs.git) |
-| **100 Python Programs Suite** | Algorithmic Foundations | 100 documented solutions covering recursion, sorting, OOP, decorators, generators, and data structures | [Repo](https://github.com/luthfan-tech/100-python-programs.git) |
-| **100 C Programs Suite** | Low-Level Systems | Pointers, memory allocation, structs, bitwise operations, and foundational systems programming | [Repo](https://github.com/luthfan-tech/100-c-programs.git) |
+| **100 Python Programs Suite** | Algorithmic Foundations | 96 / 100 documented solutions covering recursion, sorting, OOP, decorators, generators, and data structures | [Repo](https://github.com/luthfan-tech/100-python-programs.git) |
+| **100 C Programs Suite** | Low-Level Systems | 88 / 100 C programs covering fundamentals, conditionals, patterns, functions, recursion, arrays, matrices, and strings | [Repo](https://github.com/luthfan-tech/100-c-programs.git) |
 
 ---
 
@@ -130,9 +130,9 @@ This repository contains my personal 3D spatial developer portfolio. Built for t
 | Criteria | Weight | How This Project Excels |
 | :--- | :---: | :--- |
 | **Creativity** | **30%** | Procedural 3D voxel typography, aerodynamic ambient cursor, Retro CRT CLI Easter-egg shell, spatial floating hardware artifacts, and tactile physical foley sound effects. |
-| **Craft** | **30%** | Hardware-accelerated 60/120 FPS animations, unified dark cosmic emerald & obsidian design system (`#060B06` & `#5DD62C`), Studio Display workstation, and fluid responsiveness from 320px mobile to 4K displays. |
-| **Content** | **20%** | Real, working open-source applications (AdaptLearn, 30-Day Full-Stack, Python/C algorithms) with live GitHub commit badges, verified biographical dossier, and printable CV. |
-| **Performance & Accessibility** | **20%** | Sub-second First Contentful Paint with **0 heavy `.glb` models**, dual-tier graceful 2D vector fallbacks, semantic HTML5, ARIA compliance, and keyboard navigation. |
+| **Craft** | **30%** | Three.js/GSAP animations, unified dark cosmic emerald & obsidian design system (`#060B06` & `#5DD62C`), Studio Display workstation, and responsive layout from mobile to desktop. |
+| **Content** | **20%** | Links to working repositories (`AdaptLearn`, 30-Day Full-Stack, Python/C practice), profile details, and project showcase. |
+| **Performance & Accessibility** | **20%** | Procedural geometry (zero `.glb` downloads), dual-tier graceful 2D vector fallbacks, semantic HTML5, and keyboard navigation. |
 
 ---
 
