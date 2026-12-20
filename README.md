@@ -121,7 +121,7 @@ This repository contains my personal 3D spatial developer portfolio. Built for t
 | **30-Day Full-Stack Sprint** | Web Architecture & Security | React component lifecycle, state lifting, REST API contracts, JWT auth, and OWASP defense practices | [Repo](https://github.com/luthfan-tech/30-day-fullstack-challenge.git) |
 | **Python Libraries Sprint** | Data Science & Numerical ML | NumPy vector operations, Pandas dataframe aggregations, Matplotlib charts, and PyTorch Autograd training loops | [Repo](https://github.com/luthfan-tech/python-libs.git) |
 | **100 Python Programs Suite** | Algorithmic Foundations | 96 / 100 documented solutions covering recursion, sorting, OOP, decorators, generators, and data structures | [Repo](https://github.com/luthfan-tech/100-python-programs.git) |
-| **100 C Programs Suite** | Low-Level Systems | 88 / 100 C programs covering fundamentals, conditionals, patterns, functions, recursion, arrays, matrices, and strings | [Repo](https://github.com/luthfan-tech/100-c-programs.git) |
+| **100 C Programs Suite** | Low-Level Systems | 93 / 100 C programs covering fundamentals, conditionals, patterns, functions, recursion, arrays, matrices, strings, and file I/O | [Repo](https://github.com/luthfan-tech/100-c-programs.git) |
 
 ---
 
